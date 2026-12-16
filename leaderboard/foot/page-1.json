@@ -1,0 +1,31 @@
+{
+  "category": "foot",
+  "page": 1,
+  "page_size": 25,
+  "total_pages": 1,
+  "record_meters": 1432.578351158747,
+  "counts": {
+    "bike": 2,
+    "foot": 1
+  },
+  "entries": [
+    {
+      "rank": 1,
+      "id": "907c97b2",
+      "athlete_name": "Nathan Rooy",
+      "title": "Evening Run",
+      "date": "2026-10-06",
+      "verification_url": "https://www.strava.com/activities/20482118051",
+      "escape_meters": 1432.578351158747,
+      "escape_path_meters": 1689.4009458238957,
+      "duration_seconds": 418,
+      "point_manhattan": [
+        -73.98848704284984,
+        40.70913046782005
+      ],
+      "path_before": "{hvslAh|hdlCuE_IyMt@kJ_@qBgHyDV_IkBcCmGeEwEUeL_AmFs@iUzFmf@sBuLsIlHfIaPyMo@qQl@aJ}E_IsSgAiQx@mRWoQoDcImCyL}K_D_CuBcCuTqMm]`@oGo@sUcBaJmAiO{AaIiHqSq@uDxCmDpMcJpGoJfIoP~Tw]hCwFlF{ApCiIzUg]zJwL~IsMxKqS|CiDxE_AxEqDzDaLvIyQbEsC`Zw_@bP_QfOoVp^qh@bMoM|EiK`EcF",
+      "path_escape": "iyrslAfqpclC`MaSrWsT|D}GnFoDdDeKvHgMxNyRfEqHdPySrSiS~EiKpN_RlI}N~JsM~EkDpJsMzDeIvLcPbK_RrMcNhIoFxHuN`CwGjIkMnFuExNkThPuRbk@{w@nGwKr@yDbNqR`JcRbFwElFeI~GsGxHuJfP{PtTc\\zLsNnP}YvHaLzKiIlV{JdO]fPx@`MmCpVrArLpBbPi@`SyC~OnAjFuEfLl@|YxDpCjBr@}B",
+      "path_after": "mz{rlAru{blCk@uBaKaF~EgIQ_IkBqGmGyFaHiBeMeLsF}AgJq@_PsGcHsAuDxB_D`GcIlHuCCaYuFwAoBs@{JcDoFmE}B}B{IsEmFsJ~@kMzEsTpRoEj@qFwCmL{BeHeCeNbLiPpBgKdI}EnKgBlJwFnGgDp@uLcBsN}OcH~H}NvHuGbGgIbLkIdGcJxBkLrFeY`WcQlFeFjDwHpAg\\|MsNlHk_@`P_[|Ke]|ToRnNaYnNuJ`EwJrGg_@vOwFfAyUfHuNxIkh@pXuGjBcI`@eU`JsEbA{JvGoIxB{IxE{MhJ{VfOoRzJ}VdIyRpLcJbCcf@fTkRvBwUnPqCzFcCCmFzGaJxGeObI_KaAoIx@wEpBiJdHaJxIg\\d`@s@nBfBbEuDfAuMmCeYbSiKbOqB~ET|Nk@|G}BxGwHhM@vLuAjK{Ov\\\\`LoGpLaEvCiEpG}BvKpBlEoAfE{@hUoEpU_HbO}IhGwFdNe@lG_GnHyB`N{EhKTlO{DjJ_BnLGrIiB|Qb@`F_AvFoL`ImE|HeJhHkLvUeD`K}GnIvIxJ_@zFlMbGzPzK~ThS|JnCzD~BtObYrSjSbCxNdDvGzNbCxOh@~LvIfJb@pF|CnG|@dL}A`Ep@rIdG~DdGxCtJ`GjHnGbExJlJjGlAbNdWzQvS~HzHxKeB|@jD~IdOrG|H~A}@tExChDnIxIlDhApBvMpJrOtFfBg@zC~EtQrOpPrJlP|FdFhE|D`KfRnJ`E`FlPhChBbCzR[fLvFdY~DxAw@`EpB"
+    }
+  ]
+}

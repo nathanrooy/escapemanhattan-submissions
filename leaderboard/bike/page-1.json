@@ -5,7 +5,8 @@
   "total_pages": 1,
   "record_meters": 49595.79244906625,
   "counts": {
-    "bike": 2
+    "bike": 2,
+    "foot": 1
   },
   "entries": [
     {
