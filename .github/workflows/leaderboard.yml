@@ -1,0 +1,39 @@
+name: Build Leaderboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "submissions/**"
+      - "compile.go"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Compile leaderboard
+        run: go run compile.go
+
+      - name: Commit updated leaderboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leaderboard
+          if ! git diff --cached --quiet; then
+            git commit -m "update leaderboard [skip ci]"
+            git push
+          fi
