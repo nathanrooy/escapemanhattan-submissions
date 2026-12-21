@@ -1,0 +1,19 @@
+{
+  "athlete_name": "Canary Check",
+  "category": "bike",
+  "title": "Weekly Canary Check",
+  "date": "2026-01-01",
+  "verification_url": "https://escapemanhattan.fun",
+  "start_time": 1767261600,
+  "dt_rle": "1200,300,1800",
+  "polyline": "gbexlAntnalCwonBorp@oh\\~qy@o}}B_pR",
+  "escape_meters": 5503.813359548726,
+  "escape_path_meters": 9643.198806529526,
+  "duration_seconds": 2035,
+  "point_manhattan": [
+    -73.92679171299112,
+    40.877339878196366
+  ],
+  "path_before": "gbexlAntnalCwonBorp@}jEzvK",
+  "path_escape": "}~z{lAzxi`lCq|Ubzl@o}}B_pR"
+}
